@@ -1,0 +1,1 @@
+Dù hàm swapGifts được gọi theo thứ tự nào (alice, bob hay bob, alice), đoạn mã này đều so sánh chuỗi "Alice" và "Bob". Do "Alice".compareTo("Bob") < 0, cả hai luồng sẽ bắt buộc phải tranh nhau khóa Alice trước. Luồng nào chiếm được khóa của Alice sẽ tiếp tục đi lấy khóa của Bob một cách suôn sẻ mà không bị chặn đứng nữa.
